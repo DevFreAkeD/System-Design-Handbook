@@ -1,10 +1,11 @@
-# Learn System Design
+# System Design Handbook - Your Ultimate Resource for Learning and Mastering System Design.
 
 A curated learning resource for practicing and mastering **system design**, from fundamentals to real-world architectures.
 
 ## Goal
 
-Build a clear, structured path to learn system design by understanding trade-offs and documenting design decisions.
+A comprehensive, structured handbook for learning and mastering system design, covering core concepts, technology deep dives, architectural trade-offs, decision-making guides, and real-world system design case studies.
+Learn how to design scalable, reliable, and efficient systems by understanding not just how things work, but why architectural decisions are made.
 
 ## How to Use This Repo
 
