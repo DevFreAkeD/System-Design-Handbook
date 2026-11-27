@@ -1,18 +1,19 @@
-# Learn System Design
+# System Design Handbook - Your Ultimate Resource for Learning and Mastering System Design.
 
 A curated learning resource for practicing and mastering **system design**, from fundamentals to real-world architectures.
 
 ## Goal
 
-Build a clear, structured path to learn system design by understanding trade-offs and documenting design decisions.
+A comprehensive, structured handbook for learning and mastering system design, covering core concepts, technology deep dives, architectural trade-offs, decision-making guides, and real-world system design case studies.
+Learn how to design scalable, reliable, and efficient systems by understanding not just how things work, but why architectural decisions are made.
 
 ## How to Use This Repo
 
 1. Start with **Fundamentals** to learn core concepts.
 2. Go deeper into **Technologies** (Redis, Databases, Kafka, etc.) when you need tool-level detail.
 3. Use **Decision Guides** when choosing between tools in interviews.
-4. Use **Case Study** to learn from real-life System Design Case Studies.
-5. Capture your own learnings as you go.
+4. Apply the concepts to the **Case Studies**.
+5. Capture your own learnings and document the assumptions behind each decision.
 
 ## Learning Path
 
@@ -37,7 +38,7 @@ Build a clear, structured path to learn system design by understanding trade-off
 | [Redis](technologies/01-redis.md) |
 | [PostgreSQL](technologies/02-postgresql.md) |
 | [MongoDB](technologies/03-mongodb.md) |
-| [Kafka](technologies/04-kafka.md) |
+| [Apache Kafka](technologies/04-kafka.md) |
 | [RabbitMQ](technologies/05-rabbitmq.md) |
 
 ### 3. Decision Guides
@@ -56,11 +57,11 @@ Build a clear, structured path to learn system design by understanding trade-off
 ## Folder Structure
 
 ```text
-Learn System Design/
+Learn-System-Design/
 ├── README.md
 ├── fundamentals/          # Core concept notes
-├── technologies/          # Deep dives on tools
-├── decision-guides/       # How to choose between tools
+├── technologies/          # Deep dives into tools
+├── decision-guides/       # Frameworks for choosing between tools
 └── case study/            # End-to-end system design case studies
 ```
 
@@ -69,11 +70,12 @@ Learn System Design/
 - Keep write-ups focused on **why** a decision was made, not only what was built.
 - Prefer diagrams for data flow and component interactions.
 - Call out assumptions, bottlenecks, and failure modes explicitly.
+- Use Mermaid diagrams when practical so the visuals remain editable.
 
 ## Support & Contribute
 
 If you find this resource useful, please **star** the repo.
 
-Have a System Design problem to suggest, or want to contribute? Open an [issue](../../issues). Feedback and contributions are welcome.
+Have a system design problem to suggest or want to contribute? Open an [issue](https://github.com/DevFreAkeD/Learn-System-Design/issues). Feedback and contributions are welcome.
 
 Happy designing.
