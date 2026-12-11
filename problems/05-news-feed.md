@@ -524,6 +524,7 @@ flowchart TB
 Use this as an interview self-check. Tick each item you explicitly covered.
 
 ### Fan-out and write storms
+- [ ] Celebrity posts do not trigger millions of synchronous writes
 - [ ] Fan-out runs asynchronously through a queue with retries
 - [ ] Fan-out is idempotent (ZADD on the same member does not duplicate entries)
 - [ ] Fan-out backlog (consumer lag) is monitored with a freshness target
