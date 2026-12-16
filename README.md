@@ -13,7 +13,8 @@ Learn how to design scalable, reliable, and efficient systems by understanding n
 2. Go deeper into **Technologies** (Redis, Databases, Kafka, etc.) when you need tool-level detail.
 3. Use **Decision Guides** when choosing between tools in interviews.
 4. Apply the concepts to the **Case Studies**.
-5. Capture your own learnings and document the assumptions behind each decision.
+5. Practice interview-style **Problems** (URL Shortener, etc.).
+6. Capture your own learnings and document the assumptions behind each decision.
 
 ## Learning Path
 
@@ -40,6 +41,10 @@ Learn how to design scalable, reliable, and efficient systems by understanding n
 | [MongoDB](technologies/03-mongodb.md) |
 | [Apache Kafka](technologies/04-kafka.md) |
 | [RabbitMQ](technologies/05-rabbitmq.md) |
+| [Elasticsearch / OpenSearch](technologies/06-elasticsearch.md) |
+| [Apache Cassandra / ScyllaDB](technologies/07-cassandra.md) |
+| [Nginx and HAProxy](technologies/08-nginx-and-haproxy.md) |
+| [S3 and Object Storage](technologies/09-s3-and-object-storage.md) |
 
 ### 3. Decision Guides
 
@@ -47,12 +52,34 @@ Learn how to design scalable, reliable, and efficient systems by understanding n
 |-------|
 | [How to Choose a Database](decision-guides/01-how-to-choose-a-database.md) |
 | [How to Choose Messaging (RabbitMQ / Kafka / related)](decision-guides/02-how-to-choose-messaging.md) |
+| [How to Choose Caching (CDN vs Redis vs App Cache)](decision-guides/03-how-to-choose-caching.md) |
+| [How to Choose Consistency (Strong vs Eventual, Per Feature)](decision-guides/04-how-to-choose-consistency.md) |
+| [How to Choose a Search Engine](decision-guides/05-how-to-choose-a-search-engine.md) |
+| [Sync vs Async (Direct Call vs Queue vs Event)](decision-guides/06-sync-vs-async.md) |
 
 ### 4. Case Studies
 
 | Case Study |
 |------------|
 | [GTA VI Distribution & Preload Platform](case%20study/01-gta-vi-distribution.md) |
+| [Concert Ticket Booking (BookMyShow / Ticketmaster)](case%20study/02-concert-ticket-booking.md) |
+| [IPL / World Cup Live Streaming (JioHotstar)](case%20study/03-live-sports-streaming.md) |
+| [E-Commerce Flash Sale (Flipkart / Amazon)](case%20study/04-ecommerce-flash-sale.md) |
+| [UPI / Real-Time Payment System](case%20study/05-upi-realtime-payments.md) |
+| [Ride-Hailing & Live Matching (Uber / Ola)](case%20study/06-ride-hailing-uber.md) |
+
+### 5. Problems
+
+| Problem |
+|---------|
+| [URL Shortener](problems/01-url-shortner.md) |
+| [Rate Limiter](problems/02-rate-limiter.md) |
+| [Notification Service](problems/03-notification-service.md) |
+| [Search Autocomplete / Typeahead](problems/04-search-autocomplete.md) |
+| [News Feed](problems/05-news-feed.md) |
+| [Chat / Messaging](problems/06-chat-messaging.md) |
+| [Unique ID Generator](problems/07-unique-id-generator.md) |
+| [Web Crawler](problems/08-web-crawler.md) |
 
 ## Folder Structure
 
@@ -62,7 +89,8 @@ Learn-System-Design/
 ├── fundamentals/          # Core concept notes
 ├── technologies/          # Deep dives into tools
 ├── decision-guides/       # Frameworks for choosing between tools
-└── case study/            # End-to-end system design case studies
+├── case study/            # End-to-end system design case studies
+└── problems/              # Interview-style design problems
 ```
 
 ## Contributing Notes
