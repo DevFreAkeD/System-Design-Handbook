@@ -80,6 +80,11 @@ Learn how to design scalable, reliable, and efficient systems by understanding n
 | [Chat / Messaging](problems/06-chat-messaging.md) |
 | [Unique ID Generator](problems/07-unique-id-generator.md) |
 | [Web Crawler](problems/08-web-crawler.md) |
+| [Dropbox / Google Drive (File Storage & Sync)](problems/09-dropbox-file-storage.md) |
+| [Instagram (Photo Sharing)](problems/10-instagram.md) |
+| [Google Docs (Collaborative Editing)](problems/11-google-docs.md) |
+| [Proximity Service (Nearby / Yelp)](problems/12-proximity-service.md) |
+| [Leaderboard](problems/13-leaderboard.md) |
 
 ## Folder Structure
 
